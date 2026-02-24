@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Report xmlns="http://schemas.microsoft.com/sqlserver/reporting/2005/01/reportdefinition" xmlns:rd="http://schemas.microsoft.com/SQLServer/reporting/reportdesigner">
+  <DataSources>
+    <DataSource Name="DummyDataSource">
+      <ConnectionProperties>
+        <ConnectString />
+        <DataProvider>SQL</DataProvider>
+      </ConnectionProperties>
+      <rd:DataSourceID>2f78feb8-f39c-41a9-922c-ef753095a3d6</rd:DataSourceID>
+    </DataSource>
+  </DataSources>
+  <BottomMargin>1in</BottomMargin>
+  <RightMargin>1in</RightMargin>
+  <ReportParameters>
+    <ReportParameter Name="HAccNo">
+      <DataType>String</DataType>
+      <AllowBlank>true</AllowBlank>
+      <Prompt>Report_Parameter_0</Prompt>
+    </ReportParameter>
+  </ReportParameters>
+  <rd:DrawGrid>true</rd:DrawGrid>
+  <InteractiveWidth>8.5in</InteractiveWidth>
+  <rd:SnapToGrid>true</rd:SnapToGrid>
+  <Body>
+    <ReportItems>
+      <List Name="list2">
+        <ReportItems>
+          <Textbox Name="HAccNo">
+            <rd:DefaultName>HAccNo</rd:DefaultName>
+            <ZIndex>3</ZIndex>
+            <Width>0.5in</Width>
+            <Style>
+              <PaddingLeft>2pt</PaddingLeft>
+              <PaddingBottom>2pt</PaddingBottom>
+              <FontWeight>700</FontWeight>
+              <BackgroundColor>Linen</BackgroundColor>
+              <PaddingRight>2pt</PaddingRight>
+              <FontStyle>Italic</FontStyle>
+              <PaddingTop>2pt</PaddingTop>
+            </Style>
+            <CanGrow>true</CanGrow>
+            <Height>0.25in</Height>
+            <Value>=Fields!HAccNo.Value</Value>
+          </Textbox>
+          <Textbox Name="textbox1">
+            <Left>0.5in</Left>
+            <ZIndex>2</ZIndex>
+            <Width>0.875in</Width>
+            <Style>
+              <PaddingLeft>2pt</PaddingLeft>
+              <PaddingBottom>2pt</PaddingBottom>
+              <FontWeight>700</FontWeight>
+              <BackgroundColor>Linen</BackgroundColor>
+              <PaddingRight>2pt</PaddingRight>
+              <FontStyle>Italic</FontStyle>
+              <PaddingTop>2pt</PaddingTop>
+            </Style>
+            <CanGrow>true</CanGrow>
+            <Height>0.25in</Height>
+            <Value>=Fields!AccNo.Value</Value>
+          </Textbox>
+          <Textbox Name="textbox2">
+            <Left>1.375in</Left>
+            <ZIndex>1</ZIndex>
+            <Style>
+              <PaddingLeft>2pt</PaddingLeft>
+              <PaddingBottom>2pt</PaddingBottom>
+              <FontWeight>700</FontWeight>
+              <BackgroundColor>Linen</BackgroundColor>
+              <PaddingRight>2pt</PaddingRight>
+              <FontStyle>Italic</FontStyle>
+              <PaddingTop>2pt</PaddingTop>
+            </Style>
+            <CanGrow>true</CanGrow>
+            <Height>0.25in</Height>
+            <Value>=Fields!AccName.Value</Value>
+          </Textbox>
+          <Subreport Name="subreport1">
+            <Parameters>
+              <Parameter Name="HAccNo">
+                <Value>=Fields!HAccNo.Value</Value>
+              </Parameter>
+              <Parameter Name="SAccNo">
+                <Value>=Fields!AccNo.Value</Value>
+              </Parameter>
+            </Parameters>
+            <Top>0.25in</Top>
+            <ReportName>Report3</ReportName>
+          </Subreport>
+        </ReportItems>
+        <DataSetName>SAcc</DataSetName>
+        <ZIndex>1</ZIndex>
+      </List>
+      <List Name="list1">
+        <DataSetName>SAcc</DataSetName>
+        <Width>5.625in</Width>
+        <Height>0.25in</Height>
+      </List>
+    </ReportItems>
+    <Height>0.5in</Height>
+  </Body>
+  <rd:ReportID>93d069d4-4a1a-4daf-951d-d6c15065ddd4</rd:ReportID>
+  <LeftMargin>1in</LeftMargin>
+  <DataSets>
+    <DataSet Name="SAcc">
+      <rd:DataSetInfo>
+        <rd:ObjectDataSourceType>SAcc, AIS, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</rd:ObjectDataSourceType>
+        <rd:TableName>SAcc</rd:TableName>
+      </rd:DataSetInfo>
+      <Query>
+        <rd:UseGenericDesigner>true</rd:UseGenericDesigner>
+        <CommandText />
+        <DataSourceName>DummyDataSource</DataSourceName>
+      </Query>
+      <Fields>
+        <Field Name="AccName">
+          <rd:TypeName>System.String</rd:TypeName>
+          <DataField>AccName</DataField>
+        </Field>
+        <Field Name="AccNo">
+          <rd:TypeName>System.String</rd:TypeName>
+          <DataField>AccNo</DataField>
+        </Field>
+        <Field Name="HAccNo">
+          <rd:TypeName>System.String</rd:TypeName>
+          <DataField>HAccNo</DataField>
+        </Field>
+        <Field Name="ID">
+          <rd:TypeName>System.Int32</rd:TypeName>
+          <DataField>ID</DataField>
+        </Field>
+        <Field Name="Line">
+          <rd:TypeName>System.Int32</rd:TypeName>
+          <DataField>Line</DataField>
+        </Field>
+      </Fields>
+    </DataSet>
+  </DataSets>
+  <Width>6in</Width>
+  <InteractiveHeight>11in</InteractiveHeight>
+  <Language>en-US</Language>
+  <TopMargin>1in</TopMargin>
+</Report>

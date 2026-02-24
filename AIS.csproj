@@ -1,0 +1,299 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003" ToolsVersion="4.0">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProductVersion>8.0.50727</ProductVersion>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>{446FB307-8C83-46D6-934E-7E29C99D6A39}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>AIS</RootNamespace>
+    <AssemblyName>AIS</AssemblyName>
+    <TargetFrameworkVersion>v2.0</TargetFrameworkVersion>
+    <FileUpgradeFlags>
+    </FileUpgradeFlags>
+    <UpgradeBackupLocation>
+    </UpgradeBackupLocation>
+    <OldToolsVersion>2.0</OldToolsVersion>
+    <TargetFrameworkProfile>
+    </TargetFrameworkProfile>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <CodeAnalysisRuleSet>AllRules.ruleset</CodeAnalysisRuleSet>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <CodeAnalysisRuleSet>AllRules.ruleset</CodeAnalysisRuleSet>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Microsoft.ReportViewer.Common, Version=10.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL" />
+    <Reference Include="Microsoft.ReportViewer.WinForms, Version=10.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL" />
+    <Reference Include="System" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Web" />
+    <Reference Include="System.Web.Services" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="DBA\AutoNumber.cs" />
+    <Compile Include="DBA\Config.cs" />
+    <Compile Include="DBA\DBA.cs" />
+    <Compile Include="DBA\Extensions.cs" />
+    <Compile Include="DBA\FanincialYears.cs" />
+    <Compile Include="DBA\HAcc.cs" />
+    <Compile Include="DBA\OpeningBalances.cs" />
+    <Compile Include="DBA\SAcc.cs" />
+    <Compile Include="DBA\Salaries.cs" />
+    <Compile Include="DBA\TAcc.cs" />
+    <Compile Include="DBA\Transactions.cs" />
+    <Compile Include="DBA\Users.cs" />
+    <Compile Include="DBA\Vouchers.cs" />
+    <Compile Include="DBA\VoucherTransactions.cs" />
+    <Compile Include="DBA\VoucherType.cs" />
+    <Compile Include="FORMS\frmCOA.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FORMS\frmCOA.Designer.cs">
+      <DependentUpon>frmCOA.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FORMS\frmFanincialYears.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FORMS\frmFanincialYears.designer.cs">
+      <DependentUpon>frmFanincialYears.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FORMS\frmHAcc.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FORMS\frmHAcc.Designer.cs">
+      <DependentUpon>frmHAcc.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FORMS\frmOpeningBalances.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FORMS\frmOpeningBalances.Designer.cs">
+      <DependentUpon>frmOpeningBalances.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FORMS\frmSAcc.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FORMS\frmSAcc.Designer.cs">
+      <DependentUpon>frmSAcc.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FORMS\frmTAcc.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FORMS\frmTAcc.Designer.cs">
+      <DependentUpon>frmTAcc.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FORMS\frmMain.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FORMS\frmMain.Designer.cs">
+      <DependentUpon>frmMain.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FORMS\frmTransactions.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FORMS\frmTransactions.designer.cs">
+      <DependentUpon>frmTransactions.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FORMS\frmLogin.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FORMS\frmLogin.Designer.cs">
+      <DependentUpon>frmLogin.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FORMS\frmVoucherType.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FORMS\frmVoucherType.designer.cs">
+      <DependentUpon>frmVoucherType.cs</DependentUpon>
+    </Compile>
+    <Compile Include="REPORTS\TRIALBALANCE\frmTB3rd.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="REPORTS\TRIALBALANCE\frmTB3rd.Designer.cs">
+      <DependentUpon>frmTB3rd.cs</DependentUpon>
+    </Compile>
+    <Compile Include="REPORTS\TRIALBALANCE\frmTB2nd.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="REPORTS\TRIALBALANCE\frmTB2nd.Designer.cs">
+      <DependentUpon>frmTB2nd.cs</DependentUpon>
+    </Compile>
+    <Compile Include="REPORTS\frmSetDate.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="REPORTS\frmSetDate.Designer.cs">
+      <DependentUpon>frmSetDate.cs</DependentUpon>
+    </Compile>
+    <Compile Include="REPORTS\TRIALBALANCE\frmTB1st.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="REPORTS\TRIALBALANCE\frmTB1st.Designer.cs">
+      <DependentUpon>frmTB1st.cs</DependentUpon>
+    </Compile>
+    <Compile Include="REPORTS\GENERALLEDGER\frmAccount.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="REPORTS\GENERALLEDGER\frmAccount.Designer.cs">
+      <DependentUpon>frmAccount.cs</DependentUpon>
+    </Compile>
+    <Compile Include="REPORTS\GENERALLEDGER\frmGeneralLedger.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="REPORTS\GENERALLEDGER\frmGeneralLedger.Designer.cs">
+      <DependentUpon>frmGeneralLedger.cs</DependentUpon>
+    </Compile>
+    <Compile Include="REPORTS\EDITLIST\frmEditListReport.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="REPORTS\EDITLIST\frmEditListReport.Designer.cs">
+      <DependentUpon>frmEditListReport.cs</DependentUpon>
+    </Compile>
+    <Compile Include="REPORTS\COA\frmCOAReport.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="REPORTS\COA\frmCOAReport.Designer.cs">
+      <DependentUpon>frmCOAReport.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <EmbeddedResource Include="FORMS\frmOpeningBalances.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>frmOpeningBalances.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FORMS\frmVoucherType.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>frmVoucherType.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="REPORTS\GENERALLEDGER\frmAccount.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>frmAccount.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FORMS\frmCOA.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>frmCOA.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FORMS\frmFanincialYears.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>frmFanincialYears.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FORMS\frmHAcc.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>frmHAcc.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FORMS\frmLogin.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>frmLogin.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FORMS\frmMain.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>frmMain.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FORMS\frmSAcc.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>frmSAcc.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FORMS\frmTAcc.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>frmTAcc.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FORMS\frmTransactions.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>frmTransactions.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="REPORTS\frmSetDate.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>frmSetDate.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="REPORTS\COA\frmCOAReport.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>frmCOAReport.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="REPORTS\COA\Report1.rdlc" />
+    <EmbeddedResource Include="REPORTS\COA\Report2.rdlc" />
+    <EmbeddedResource Include="REPORTS\COA\Report3.rdlc" />
+    <EmbeddedResource Include="REPORTS\EDITLIST\frmEditListReport.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>frmEditListReport.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="REPORTS\EDITLIST\Report4.rdlc" />
+    <EmbeddedResource Include="REPORTS\EDITLIST\Report5.rdlc" />
+    <EmbeddedResource Include="REPORTS\GENERALLEDGER\frmGeneralLedger.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>frmGeneralLedger.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="REPORTS\GENERALLEDGER\Report6.rdlc" />
+    <EmbeddedResource Include="REPORTS\GENERALLEDGER\Report7.rdlc" />
+    <EmbeddedResource Include="REPORTS\TRIALBALANCE\frmTB1st.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>frmTB1st.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="REPORTS\TRIALBALANCE\frmTB2nd.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>frmTB2nd.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="REPORTS\TRIALBALANCE\frmTB3rd.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>frmTB3rd.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="REPORTS\TRIALBALANCE\Report10.rdlc" />
+    <EmbeddedResource Include="REPORTS\TRIALBALANCE\Report11.rdlc" />
+    <EmbeddedResource Include="REPORTS\TRIALBALANCE\Report12.rdlc" />
+    <EmbeddedResource Include="REPORTS\TRIALBALANCE\Report13.rdlc" />
+    <EmbeddedResource Include="REPORTS\TRIALBALANCE\Report8.rdlc" />
+    <EmbeddedResource Include="REPORTS\TRIALBALANCE\Report9.rdlc" />
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <None Include="app.config" />
+    <None Include="Properties\DataSources\FanincialYears.datasource" />
+    <None Include="Properties\DataSources\HAcc.datasource" />
+    <None Include="Properties\DataSources\SAcc.datasource" />
+    <None Include="Properties\DataSources\TAcc.datasource" />
+    <None Include="Properties\DataSources\Vouchers.datasource" />
+    <None Include="Properties\DataSources\VoucherTransactions.datasource" />
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <Import Project="$(MSBuildBinPath)\Microsoft.CSharp.targets" />
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>

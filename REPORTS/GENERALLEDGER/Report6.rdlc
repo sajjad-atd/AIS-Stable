@@ -1,0 +1,271 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Report xmlns="http://schemas.microsoft.com/sqlserver/reporting/2005/01/reportdefinition" xmlns:rd="http://schemas.microsoft.com/SQLServer/reporting/reportdesigner">
+  <DataSources>
+    <DataSource Name="DummyDataSource">
+      <ConnectionProperties>
+        <ConnectString />
+        <DataProvider>SQL</DataProvider>
+      </ConnectionProperties>
+      <rd:DataSourceID>3fd504b4-16c9-4585-a967-f01740c64f77</rd:DataSourceID>
+    </DataSource>
+  </DataSources>
+  <BottomMargin>0.5in</BottomMargin>
+  <RightMargin>0.5in</RightMargin>
+  <rd:DrawGrid>true</rd:DrawGrid>
+  <InteractiveWidth>8.5in</InteractiveWidth>
+  <rd:SnapToGrid>true</rd:SnapToGrid>
+  <Body>
+    <ReportItems>
+      <List Name="list1">
+        <ReportItems>
+          <Subreport Name="subreport1">
+            <Parameters>
+              <Parameter Name="HAccNo">
+                <Value>=Fields!HAccNo.Value</Value>
+              </Parameter>
+              <Parameter Name="SAccNo">
+                <Value>=Fields!SAccNo.Value</Value>
+              </Parameter>
+              <Parameter Name="AccNo">
+                <Value>=Fields!AccNo.Value</Value>
+              </Parameter>
+            </Parameters>
+            <ReportName>Report7</ReportName>
+          </Subreport>
+        </ReportItems>
+        <DataSetName>TAcc</DataSetName>
+        <Top>1.875in</Top>
+        <ZIndex>7</ZIndex>
+      </List>
+      <Textbox Name="textbox3">
+        <rd:DefaultName>textbox3</rd:DefaultName>
+        <ZIndex>6</ZIndex>
+        <Style>
+          <TextAlign>Center</TextAlign>
+          <PaddingLeft>2pt</PaddingLeft>
+          <PaddingBottom>2pt</PaddingBottom>
+          <FontFamily>Times New Roman</FontFamily>
+          <FontWeight>700</FontWeight>
+          <FontSize>28pt</FontSize>
+          <PaddingRight>2pt</PaddingRight>
+          <PaddingTop>2pt</PaddingTop>
+        </Style>
+        <CanGrow>true</CanGrow>
+        <Height>0.5in</Height>
+        <Value>GHANI GLASS LIMITED</Value>
+      </Textbox>
+      <Textbox Name="textbox4">
+        <Top>0.5in</Top>
+        <ZIndex>5</ZIndex>
+        <Style>
+          <TextAlign>Center</TextAlign>
+          <PaddingLeft>2pt</PaddingLeft>
+          <PaddingBottom>2pt</PaddingBottom>
+          <FontFamily>Times New Roman</FontFamily>
+          <FontWeight>700</FontWeight>
+          <FontSize>26pt</FontSize>
+          <PaddingRight>2pt</PaddingRight>
+          <PaddingTop>2pt</PaddingTop>
+        </Style>
+        <CanGrow>true</CanGrow>
+        <Height>0.5in</Height>
+        <Value>HATTAR PLANT</Value>
+      </Textbox>
+      <Textbox Name="textbox5">
+        <Top>1in</Top>
+        <ZIndex>4</ZIndex>
+        <Style>
+          <TextAlign>Center</TextAlign>
+          <PaddingLeft>2pt</PaddingLeft>
+          <PaddingBottom>2pt</PaddingBottom>
+          <FontFamily>Times New Roman</FontFamily>
+          <FontWeight>700</FontWeight>
+          <FontSize>18pt</FontSize>
+          <PaddingRight>2pt</PaddingRight>
+          <PaddingTop>2pt</PaddingTop>
+        </Style>
+        <CanGrow>true</CanGrow>
+        <Height>0.375in</Height>
+        <Value>GENERAL LEDGER</Value>
+      </Textbox>
+      <Textbox Name="textbox1">
+        <Left>3.625in</Left>
+        <Top>1.375in</Top>
+        <ZIndex>3</ZIndex>
+        <Width>0.375in</Width>
+        <Style>
+          <TextAlign>Center</TextAlign>
+          <PaddingLeft>2pt</PaddingLeft>
+          <PaddingBottom>2pt</PaddingBottom>
+          <FontFamily>Times New Roman</FontFamily>
+          <FontWeight>700</FontWeight>
+          <FontSize>14pt</FontSize>
+          <PaddingRight>2pt</PaddingRight>
+          <PaddingTop>2pt</PaddingTop>
+        </Style>
+        <CanGrow>true</CanGrow>
+        <Height>0.25in</Height>
+        <Value>To</Value>
+      </Textbox>
+      <Textbox Name="textbox2">
+        <Left>1.875in</Left>
+        <Top>1.375in</Top>
+        <ZIndex>2</ZIndex>
+        <Width>0.625in</Width>
+        <Style>
+          <TextAlign>Left</TextAlign>
+          <PaddingLeft>2pt</PaddingLeft>
+          <PaddingBottom>2pt</PaddingBottom>
+          <FontFamily>Times New Roman</FontFamily>
+          <FontWeight>700</FontWeight>
+          <FontSize>14pt</FontSize>
+          <PaddingRight>2pt</PaddingRight>
+          <PaddingTop>2pt</PaddingTop>
+        </Style>
+        <CanGrow>true</CanGrow>
+        <Height>0.25in</Height>
+        <Value>From</Value>
+      </Textbox>
+      <Textbox Name="textbox6">
+        <Left>2.5in</Left>
+        <Top>1.375in</Top>
+        <ZIndex>1</ZIndex>
+        <Width>1.125in</Width>
+        <Style>
+          <PaddingLeft>2pt</PaddingLeft>
+          <PaddingBottom>2pt</PaddingBottom>
+          <FontFamily>Times New Roman</FontFamily>
+          <FontWeight>700</FontWeight>
+          <FontSize>14pt</FontSize>
+          <PaddingRight>2pt</PaddingRight>
+          <PaddingTop>2pt</PaddingTop>
+        </Style>
+        <CanGrow>true</CanGrow>
+        <Height>0.25in</Height>
+        <Value>=First(Fields!From.Value, "FanincialYears")</Value>
+      </Textbox>
+      <Textbox Name="textbox7">
+        <Left>4in</Left>
+        <Top>1.375in</Top>
+        <Width>1.125in</Width>
+        <Style>
+          <TextAlign>Right</TextAlign>
+          <PaddingLeft>2pt</PaddingLeft>
+          <PaddingBottom>2pt</PaddingBottom>
+          <FontFamily>Times New Roman</FontFamily>
+          <FontWeight>700</FontWeight>
+          <FontSize>14pt</FontSize>
+          <PaddingRight>2pt</PaddingRight>
+          <PaddingTop>2pt</PaddingTop>
+        </Style>
+        <CanGrow>true</CanGrow>
+        <Height>0.25in</Height>
+        <Value>=First(Fields!To.Value, "FanincialYears")</Value>
+      </Textbox>
+    </ReportItems>
+    <Height>2.125in</Height>
+  </Body>
+  <rd:ReportID>24d04abe-6bf0-48ae-9fe2-fd8688bdfa9f</rd:ReportID>
+  <LeftMargin>0.5in</LeftMargin>
+  <DataSets>
+    <DataSet Name="FanincialYears">
+      <rd:DataSetInfo>
+        <rd:ObjectDataSourceType>FanincialYears, AIS, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</rd:ObjectDataSourceType>
+        <rd:TableName>FanincialYears</rd:TableName>
+      </rd:DataSetInfo>
+      <Query>
+        <rd:UseGenericDesigner>true</rd:UseGenericDesigner>
+        <CommandText />
+        <DataSourceName>DummyDataSource</DataSourceName>
+      </Query>
+      <Fields>
+        <Field Name="Active">
+          <rd:TypeName>System.Boolean</rd:TypeName>
+          <DataField>Active</DataField>
+        </Field>
+        <Field Name="Description">
+          <rd:TypeName>System.String</rd:TypeName>
+          <DataField>Description</DataField>
+        </Field>
+        <Field Name="EndYear">
+          <rd:TypeName>System.DateTime</rd:TypeName>
+          <DataField>EndYear</DataField>
+        </Field>
+        <Field Name="From">
+          <rd:TypeName>System.String</rd:TypeName>
+          <DataField>From</DataField>
+        </Field>
+        <Field Name="ID">
+          <rd:TypeName>System.Int32</rd:TypeName>
+          <DataField>ID</DataField>
+        </Field>
+        <Field Name="StartYear">
+          <rd:TypeName>System.DateTime</rd:TypeName>
+          <DataField>StartYear</DataField>
+        </Field>
+        <Field Name="To">
+          <rd:TypeName>System.String</rd:TypeName>
+          <DataField>To</DataField>
+        </Field>
+      </Fields>
+    </DataSet>
+    <DataSet Name="TAcc">
+      <rd:DataSetInfo>
+        <rd:ObjectDataSourceType>TAcc, AIS, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</rd:ObjectDataSourceType>
+        <rd:TableName>TAcc</rd:TableName>
+      </rd:DataSetInfo>
+      <Query>
+        <rd:UseGenericDesigner>true</rd:UseGenericDesigner>
+        <CommandText />
+        <DataSourceName>DummyDataSource</DataSourceName>
+      </Query>
+      <Fields>
+        <Field Name="AccName">
+          <rd:TypeName>System.String</rd:TypeName>
+          <DataField>AccName</DataField>
+        </Field>
+        <Field Name="AccNo">
+          <rd:TypeName>System.String</rd:TypeName>
+          <DataField>AccNo</DataField>
+        </Field>
+        <Field Name="HAccNo">
+          <rd:TypeName>System.String</rd:TypeName>
+          <DataField>HAccNo</DataField>
+        </Field>
+        <Field Name="ID">
+          <rd:TypeName>System.Int32</rd:TypeName>
+          <DataField>ID</DataField>
+        </Field>
+        <Field Name="Line">
+          <rd:TypeName>System.Int32</rd:TypeName>
+          <DataField>Line</DataField>
+        </Field>
+        <Field Name="OpeingDate">
+          <rd:TypeName>System.DateTime</rd:TypeName>
+          <DataField>OpeingDate</DataField>
+        </Field>
+        <Field Name="OpeningBalance">
+          <rd:TypeName>System.Single</rd:TypeName>
+          <DataField>OpeningBalance</DataField>
+        </Field>
+        <Field Name="SAccNo">
+          <rd:TypeName>System.String</rd:TypeName>
+          <DataField>SAccNo</DataField>
+        </Field>
+        <Field Name="Header">
+          <rd:TypeName>System.String</rd:TypeName>
+          <DataField>Header</DataField>
+        </Field>
+        <Field Name="SubHeader">
+          <rd:TypeName>System.String</rd:TypeName>
+          <DataField>SubHeader</DataField>
+        </Field>
+      </Fields>
+    </DataSet>
+  </DataSets>
+  <Code />
+  <Width>6.875in</Width>
+  <InteractiveHeight>11in</InteractiveHeight>
+  <Language>en-US</Language>
+  <TopMargin>0.5in</TopMargin>
+</Report>

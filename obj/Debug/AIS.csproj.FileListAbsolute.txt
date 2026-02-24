@@ -1,0 +1,90 @@
+D:\My Progames\AIS\obj\Debug\AIS.exe
+D:\My Progames\AIS\bin\Debug\AIS.exe
+D:\My Progames\AIS\bin\Debug\AIS.pdb
+D:\My Progames\AIS\obj\Debug\ResolveAssemblyReference.cache
+D:\My Progames\AIS\obj\Debug\AIS.frmOpeningBalances.resources
+D:\My Progames\AIS\obj\Debug\AIS.frmVoucherType.resources
+D:\My Progames\AIS\obj\Debug\AIS.frmAccount.resources
+D:\My Progames\AIS\obj\Debug\AIS.frmCOA.resources
+D:\My Progames\AIS\obj\Debug\AIS.frmFanincialYears.resources
+D:\My Progames\AIS\obj\Debug\AIS.frmHAcc.resources
+D:\My Progames\AIS\obj\Debug\AIS.frmLogin.resources
+D:\My Progames\AIS\obj\Debug\AIS.frmMain.resources
+D:\My Progames\AIS\obj\Debug\AIS.frmSAcc.resources
+D:\My Progames\AIS\obj\Debug\AIS.frmTAcc.resources
+D:\My Progames\AIS\obj\Debug\AIS.frmTransactions.resources
+D:\My Progames\AIS\obj\Debug\AIS.frmSetDate.resources
+D:\My Progames\AIS\obj\Debug\AIS.Properties.Resources.resources
+D:\My Progames\AIS\obj\Debug\AIS.frmCOAReport.resources
+D:\My Progames\AIS\obj\Debug\AIS.frmEditListReport.resources
+D:\My Progames\AIS\obj\Debug\AIS.frmGeneralLedger.resources
+D:\My Progames\AIS\obj\Debug\AIS.frmTB1st.resources
+D:\My Progames\AIS\obj\Debug\AIS.frmTB2nd.resources
+D:\My Progames\AIS\obj\Debug\AIS.frmTB3rd.resources
+D:\My Progames\AIS\obj\Debug\GenerateResource-ResGen.read.1.tlog
+D:\My Progames\AIS\obj\Debug\GenerateResource-ResGen.write.1.tlog
+D:\My Progames\AIS\obj\Debug\RdlCompile.cache
+D:\My Progames\AIS\obj\Debug\RdlCompile.compiled
+D:\My Progames\AIS\obj\Debug\AIS.pdb
+D:\Google Drive\Software Development\AIS Ver 1.0\obj\Debug\AIS.exe
+D:\Google Drive\Software Development\AIS Ver 1.0\obj\Debug\AIS.pdb
+D:\Google Drive\Software Development\AIS Ver 1.0\obj\Debug\AIS.csprojResolveAssemblyReference.cache
+D:\Google Drive\Software Development\AIS Ver 1.0\obj\Debug\AIS.frmOpeningBalances.resources
+D:\Google Drive\Software Development\AIS Ver 1.0\obj\Debug\AIS.frmVoucherType.resources
+D:\Google Drive\Software Development\AIS Ver 1.0\obj\Debug\AIS.frmAccount.resources
+D:\Google Drive\Software Development\AIS Ver 1.0\obj\Debug\AIS.frmCOA.resources
+D:\Google Drive\Software Development\AIS Ver 1.0\obj\Debug\AIS.frmFanincialYears.resources
+D:\Google Drive\Software Development\AIS Ver 1.0\obj\Debug\AIS.frmHAcc.resources
+D:\Google Drive\Software Development\AIS Ver 1.0\obj\Debug\AIS.frmLogin.resources
+D:\Google Drive\Software Development\AIS Ver 1.0\obj\Debug\AIS.frmMain.resources
+D:\Google Drive\Software Development\AIS Ver 1.0\obj\Debug\AIS.frmSAcc.resources
+D:\Google Drive\Software Development\AIS Ver 1.0\obj\Debug\AIS.frmTAcc.resources
+D:\Google Drive\Software Development\AIS Ver 1.0\obj\Debug\AIS.frmTransactions.resources
+D:\Google Drive\Software Development\AIS Ver 1.0\obj\Debug\AIS.frmSetDate.resources
+D:\Google Drive\Software Development\AIS Ver 1.0\obj\Debug\AIS.Properties.Resources.resources
+D:\Google Drive\Software Development\AIS Ver 1.0\obj\Debug\AIS.frmCOAReport.resources
+D:\Google Drive\Software Development\AIS Ver 1.0\obj\Debug\AIS.frmEditListReport.resources
+D:\Google Drive\Software Development\AIS Ver 1.0\obj\Debug\AIS.frmGeneralLedger.resources
+D:\Google Drive\Software Development\AIS Ver 1.0\obj\Debug\AIS.frmTB1st.resources
+D:\Google Drive\Software Development\AIS Ver 1.0\obj\Debug\AIS.frmTB2nd.resources
+D:\Google Drive\Software Development\AIS Ver 1.0\obj\Debug\AIS.frmTB3rd.resources
+D:\Google Drive\Software Development\AIS Ver 1.0\obj\Debug\AIS.csproj.GenerateResource.Cache
+D:\Google Drive\Software Development\AIS Ver 1.0\obj\Debug\RdlCompile.cache
+D:\Google Drive\Software Development\AIS Ver 1.0\obj\Debug\RdlCompile.compiled
+D:\Google Drive\Software Development\AIS Ver 1.0\bin\Debug\AIS.exe.config
+D:\Google Drive\Software Development\AIS Ver 1.0\bin\Debug\AIS.exe
+D:\Google Drive\Software Development\AIS Ver 1.0\bin\Debug\AIS.pdb
+D:\Google Drive\Software Development\AIS Ver 1.0\bin\Debug\Microsoft.ReportViewer.Common.dll
+D:\Google Drive\Software Development\AIS Ver 1.0\bin\Debug\Microsoft.ReportViewer.WinForms.dll
+D:\Google Drive\Software Development\AIS Ver 1.0\bin\Debug\Microsoft.ReportViewer.WinForms.xml
+D:\Software Development\AIS Ver 1.0\bin\Debug\AIS.exe.config
+D:\Software Development\AIS Ver 1.0\bin\Debug\AIS.exe
+D:\Software Development\AIS Ver 1.0\bin\Debug\AIS.pdb
+D:\Software Development\AIS Ver 1.0\bin\Debug\Microsoft.ReportViewer.Common.dll
+D:\Software Development\AIS Ver 1.0\bin\Debug\Microsoft.ReportViewer.WinForms.dll
+D:\Software Development\AIS Ver 1.0\bin\Debug\Microsoft.ReportViewer.WinForms.xml
+D:\Software Development\AIS Ver 1.0\obj\Debug\AIS.csproj.AssemblyReference.cache
+D:\Software Development\AIS Ver 1.0\obj\Debug\AIS.frmOpeningBalances.resources
+D:\Software Development\AIS Ver 1.0\obj\Debug\AIS.frmVoucherType.resources
+D:\Software Development\AIS Ver 1.0\obj\Debug\AIS.frmAccount.resources
+D:\Software Development\AIS Ver 1.0\obj\Debug\AIS.frmCOA.resources
+D:\Software Development\AIS Ver 1.0\obj\Debug\AIS.frmFanincialYears.resources
+D:\Software Development\AIS Ver 1.0\obj\Debug\AIS.frmHAcc.resources
+D:\Software Development\AIS Ver 1.0\obj\Debug\AIS.frmLogin.resources
+D:\Software Development\AIS Ver 1.0\obj\Debug\AIS.frmMain.resources
+D:\Software Development\AIS Ver 1.0\obj\Debug\AIS.frmSAcc.resources
+D:\Software Development\AIS Ver 1.0\obj\Debug\AIS.frmTAcc.resources
+D:\Software Development\AIS Ver 1.0\obj\Debug\AIS.frmTransactions.resources
+D:\Software Development\AIS Ver 1.0\obj\Debug\AIS.frmSetDate.resources
+D:\Software Development\AIS Ver 1.0\obj\Debug\AIS.Properties.Resources.resources
+D:\Software Development\AIS Ver 1.0\obj\Debug\AIS.frmCOAReport.resources
+D:\Software Development\AIS Ver 1.0\obj\Debug\AIS.frmEditListReport.resources
+D:\Software Development\AIS Ver 1.0\obj\Debug\AIS.frmGeneralLedger.resources
+D:\Software Development\AIS Ver 1.0\obj\Debug\AIS.frmTB1st.resources
+D:\Software Development\AIS Ver 1.0\obj\Debug\AIS.frmTB2nd.resources
+D:\Software Development\AIS Ver 1.0\obj\Debug\AIS.frmTB3rd.resources
+D:\Software Development\AIS Ver 1.0\obj\Debug\AIS.csproj.GenerateResource.cache
+D:\Software Development\AIS Ver 1.0\obj\Debug\AIS.csproj.CoreCompileInputs.cache
+D:\Software Development\AIS Ver 1.0\obj\Debug\AIS.csproj.CopyComplete
+D:\Software Development\AIS Ver 1.0\obj\Debug\AIS.exe
+D:\Software Development\AIS Ver 1.0\obj\Debug\AIS.pdb

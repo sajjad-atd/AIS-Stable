@@ -1,0 +1,346 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Report xmlns="http://schemas.microsoft.com/sqlserver/reporting/2005/01/reportdefinition" xmlns:rd="http://schemas.microsoft.com/SQLServer/reporting/reportdesigner">
+  <DataSources>
+    <DataSource Name="DummyDataSource">
+      <ConnectionProperties>
+        <ConnectString />
+        <DataProvider>SQL</DataProvider>
+      </ConnectionProperties>
+      <rd:DataSourceID>3c718cec-5e29-49be-9422-f903c54bd9db</rd:DataSourceID>
+    </DataSource>
+  </DataSources>
+  <BottomMargin>1in</BottomMargin>
+  <RightMargin>1in</RightMargin>
+  <rd:DrawGrid>true</rd:DrawGrid>
+  <InteractiveWidth>8.5in</InteractiveWidth>
+  <rd:SnapToGrid>true</rd:SnapToGrid>
+  <Body>
+    <ReportItems>
+      <List Name="list1">
+        <ReportItems>
+          <Subreport Name="subreport1">
+            <Parameters>
+              <Parameter Name="VoucherID">
+                <Value>=Fields!ID.Value</Value>
+              </Parameter>
+            </Parameters>
+            <Top>0.25in</Top>
+            <ZIndex>2</ZIndex>
+            <ReportName>Report5</ReportName>
+          </Subreport>
+          <Textbox Name="Date">
+            <Left>4.625in</Left>
+            <rd:DefaultName>Date</rd:DefaultName>
+            <ZIndex>1</ZIndex>
+            <Style>
+              <TextAlign>Right</TextAlign>
+              <PaddingLeft>2pt</PaddingLeft>
+              <PaddingBottom>2pt</PaddingBottom>
+              <TextDecoration>Underline</TextDecoration>
+              <PaddingRight>2pt</PaddingRight>
+              <PaddingTop>2pt</PaddingTop>
+            </Style>
+            <CanGrow>true</CanGrow>
+            <Height>0.25in</Height>
+            <Value>="Date : "+Fields!Date.Value</Value>
+          </Textbox>
+          <Textbox Name="textbox8">
+            <Width>2.375in</Width>
+            <Style>
+              <TextAlign>Left</TextAlign>
+              <PaddingLeft>2pt</PaddingLeft>
+              <PaddingBottom>2pt</PaddingBottom>
+              <TextDecoration>Underline</TextDecoration>
+              <PaddingRight>2pt</PaddingRight>
+              <PaddingTop>2pt</PaddingTop>
+            </Style>
+            <CanGrow>true</CanGrow>
+            <Height>0.25in</Height>
+            <Value>="VR Ref # :  "+Fields!VoucherType.Value+"-"+Fields!VoucherNo.Value.ToString()</Value>
+          </Textbox>
+        </ReportItems>
+        <DataSetName>Vouchers</DataSetName>
+        <Top>1.625in</Top>
+        <ZIndex>7</ZIndex>
+      </List>
+      <Textbox Name="textbox3">
+        <rd:DefaultName>textbox3</rd:DefaultName>
+        <ZIndex>6</ZIndex>
+        <Style>
+          <TextAlign>Center</TextAlign>
+          <PaddingLeft>2pt</PaddingLeft>
+          <PaddingBottom>2pt</PaddingBottom>
+          <FontFamily>Times New Roman</FontFamily>
+          <FontWeight>700</FontWeight>
+          <FontSize>28pt</FontSize>
+          <PaddingRight>2pt</PaddingRight>
+          <PaddingTop>2pt</PaddingTop>
+        </Style>
+        <CanGrow>true</CanGrow>
+        <Height>0.5in</Height>
+        <Value>GHANI GLASS LIMITED</Value>
+      </Textbox>
+      <Textbox Name="textbox4">
+        <Top>0.5in</Top>
+        <ZIndex>5</ZIndex>
+        <Style>
+          <TextAlign>Center</TextAlign>
+          <PaddingLeft>2pt</PaddingLeft>
+          <PaddingBottom>2pt</PaddingBottom>
+          <FontFamily>Times New Roman</FontFamily>
+          <FontWeight>700</FontWeight>
+          <FontSize>26pt</FontSize>
+          <PaddingRight>2pt</PaddingRight>
+          <PaddingTop>2pt</PaddingTop>
+        </Style>
+        <CanGrow>true</CanGrow>
+        <Height>0.5in</Height>
+        <Value>HATTAR PLANT</Value>
+      </Textbox>
+      <Textbox Name="textbox5">
+        <Top>1in</Top>
+        <ZIndex>4</ZIndex>
+        <Style>
+          <TextAlign>Center</TextAlign>
+          <PaddingLeft>2pt</PaddingLeft>
+          <PaddingBottom>2pt</PaddingBottom>
+          <FontFamily>Times New Roman</FontFamily>
+          <FontWeight>700</FontWeight>
+          <FontSize>18pt</FontSize>
+          <PaddingRight>2pt</PaddingRight>
+          <PaddingTop>2pt</PaddingTop>
+        </Style>
+        <CanGrow>true</CanGrow>
+        <Height>0.375in</Height>
+        <Value>EDIT LIST</Value>
+      </Textbox>
+      <Textbox Name="textbox1">
+        <Left>3.5in</Left>
+        <Top>1.375in</Top>
+        <ZIndex>3</ZIndex>
+        <Width>0.375in</Width>
+        <Style>
+          <TextAlign>Center</TextAlign>
+          <PaddingLeft>2pt</PaddingLeft>
+          <PaddingBottom>2pt</PaddingBottom>
+          <FontFamily>Times New Roman</FontFamily>
+          <FontWeight>700</FontWeight>
+          <FontSize>14pt</FontSize>
+          <PaddingRight>2pt</PaddingRight>
+          <PaddingTop>2pt</PaddingTop>
+        </Style>
+        <CanGrow>true</CanGrow>
+        <Height>0.25in</Height>
+        <Value>To</Value>
+      </Textbox>
+      <Textbox Name="textbox2">
+        <Left>1.75in</Left>
+        <Top>1.375in</Top>
+        <ZIndex>2</ZIndex>
+        <Width>0.625in</Width>
+        <Style>
+          <TextAlign>Center</TextAlign>
+          <PaddingLeft>2pt</PaddingLeft>
+          <PaddingBottom>2pt</PaddingBottom>
+          <FontFamily>Times New Roman</FontFamily>
+          <FontWeight>700</FontWeight>
+          <FontSize>14pt</FontSize>
+          <PaddingRight>2pt</PaddingRight>
+          <PaddingTop>2pt</PaddingTop>
+        </Style>
+        <CanGrow>true</CanGrow>
+        <Height>0.25in</Height>
+        <Value>From</Value>
+      </Textbox>
+      <Textbox Name="textbox7">
+        <Left>3.875in</Left>
+        <Top>1.375in</Top>
+        <ZIndex>1</ZIndex>
+        <Width>1.125in</Width>
+        <Style>
+          <TextAlign>Right</TextAlign>
+          <PaddingLeft>2pt</PaddingLeft>
+          <PaddingBottom>2pt</PaddingBottom>
+          <FontFamily>Times New Roman</FontFamily>
+          <FontWeight>700</FontWeight>
+          <FontSize>14pt</FontSize>
+          <PaddingRight>2pt</PaddingRight>
+          <PaddingTop>2pt</PaddingTop>
+        </Style>
+        <CanGrow>true</CanGrow>
+        <Height>0.25in</Height>
+        <Value>=First(Fields!To.Value, "FanincialYears")</Value>
+      </Textbox>
+      <Textbox Name="textbox6">
+        <Left>2.375in</Left>
+        <Top>1.375in</Top>
+        <Width>1.125in</Width>
+        <Style>
+          <TextAlign>Left</TextAlign>
+          <PaddingLeft>2pt</PaddingLeft>
+          <PaddingBottom>2pt</PaddingBottom>
+          <FontFamily>Times New Roman</FontFamily>
+          <FontWeight>700</FontWeight>
+          <FontSize>14pt</FontSize>
+          <PaddingRight>2pt</PaddingRight>
+          <PaddingTop>2pt</PaddingTop>
+        </Style>
+        <CanGrow>true</CanGrow>
+        <Height>0.25in</Height>
+        <Value>=First(Fields!From.Value, "FanincialYears")</Value>
+      </Textbox>
+    </ReportItems>
+    <Height>2.125in</Height>
+  </Body>
+  <rd:ReportID>0f6a5bf9-5cb2-49c6-a734-85714965586f</rd:ReportID>
+  <LeftMargin>1in</LeftMargin>
+  <DataSets>
+    <DataSet Name="Vouchers">
+      <rd:DataSetInfo>
+        <rd:ObjectDataSourceType>Vouchers, AIS, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</rd:ObjectDataSourceType>
+        <rd:TableName>Vouchers</rd:TableName>
+      </rd:DataSetInfo>
+      <Query>
+        <rd:UseGenericDesigner>true</rd:UseGenericDesigner>
+        <CommandText />
+        <DataSourceName>DummyDataSource</DataSourceName>
+      </Query>
+      <Fields>
+        <Field Name="CurrentDate">
+          <rd:TypeName>System.DateTime</rd:TypeName>
+          <DataField>CurrentDate</DataField>
+        </Field>
+        <Field Name="Description">
+          <rd:TypeName>System.String</rd:TypeName>
+          <DataField>Description</DataField>
+        </Field>
+        <Field Name="EnterBy">
+          <rd:TypeName>System.String</rd:TypeName>
+          <DataField>EnterBy</DataField>
+        </Field>
+        <Field Name="ID">
+          <rd:TypeName>System.Int32</rd:TypeName>
+          <DataField>ID</DataField>
+        </Field>
+        <Field Name="IsPosted">
+          <rd:TypeName>System.Boolean</rd:TypeName>
+          <DataField>IsPosted</DataField>
+        </Field>
+        <Field Name="PostBy">
+          <rd:TypeName>System.String</rd:TypeName>
+          <DataField>PostBy</DataField>
+        </Field>
+        <Field Name="VoucherNo">
+          <rd:TypeName>System.Int32</rd:TypeName>
+          <DataField>VoucherNo</DataField>
+        </Field>
+        <Field Name="Date">
+          <rd:TypeName>System.String</rd:TypeName>
+          <DataField>Date</DataField>
+        </Field>
+        <Field Name="TypeID">
+          <rd:TypeName>System.Int32</rd:TypeName>
+          <DataField>TypeID</DataField>
+        </Field>
+        <Field Name="VoucherType">
+          <rd:TypeName>System.String</rd:TypeName>
+          <DataField>VoucherType</DataField>
+        </Field>
+      </Fields>
+    </DataSet>
+    <DataSet Name="FanincialYears">
+      <rd:DataSetInfo>
+        <rd:ObjectDataSourceType>FanincialYears, AIS, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</rd:ObjectDataSourceType>
+        <rd:TableName>FanincialYears</rd:TableName>
+      </rd:DataSetInfo>
+      <Query>
+        <rd:UseGenericDesigner>true</rd:UseGenericDesigner>
+        <CommandText />
+        <DataSourceName>DummyDataSource</DataSourceName>
+      </Query>
+      <Fields>
+        <Field Name="Active">
+          <rd:TypeName>System.Boolean</rd:TypeName>
+          <DataField>Active</DataField>
+        </Field>
+        <Field Name="Description">
+          <rd:TypeName>System.String</rd:TypeName>
+          <DataField>Description</DataField>
+        </Field>
+        <Field Name="EndYear">
+          <rd:TypeName>System.DateTime</rd:TypeName>
+          <DataField>EndYear</DataField>
+        </Field>
+        <Field Name="From">
+          <rd:TypeName>System.String</rd:TypeName>
+          <DataField>From</DataField>
+        </Field>
+        <Field Name="ID">
+          <rd:TypeName>System.Int32</rd:TypeName>
+          <DataField>ID</DataField>
+        </Field>
+        <Field Name="StartYear">
+          <rd:TypeName>System.DateTime</rd:TypeName>
+          <DataField>StartYear</DataField>
+        </Field>
+        <Field Name="To">
+          <rd:TypeName>System.String</rd:TypeName>
+          <DataField>To</DataField>
+        </Field>
+      </Fields>
+    </DataSet>
+    <DataSet Name="VoucherTransactions">
+      <rd:DataSetInfo>
+        <rd:ObjectDataSourceType>VoucherTransactions, AIS, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null</rd:ObjectDataSourceType>
+        <rd:TableName>VoucherTransactions</rd:TableName>
+      </rd:DataSetInfo>
+      <Query>
+        <rd:UseGenericDesigner>true</rd:UseGenericDesigner>
+        <CommandText />
+        <DataSourceName>DummyDataSource</DataSourceName>
+      </Query>
+      <Fields>
+        <Field Name="AccNo">
+          <rd:TypeName>System.String</rd:TypeName>
+          <DataField>AccNo</DataField>
+        </Field>
+        <Field Name="Credit">
+          <rd:TypeName>System.Single</rd:TypeName>
+          <DataField>Credit</DataField>
+        </Field>
+        <Field Name="CurrentDate">
+          <rd:TypeName>System.DateTime</rd:TypeName>
+          <DataField>CurrentDate</DataField>
+        </Field>
+        <Field Name="Debit">
+          <rd:TypeName>System.Single</rd:TypeName>
+          <DataField>Debit</DataField>
+        </Field>
+        <Field Name="Description">
+          <rd:TypeName>System.String</rd:TypeName>
+          <DataField>Description</DataField>
+        </Field>
+        <Field Name="HAcc">
+          <rd:TypeName>System.String</rd:TypeName>
+          <DataField>HAcc</DataField>
+        </Field>
+        <Field Name="ID">
+          <rd:TypeName>System.Int32</rd:TypeName>
+          <DataField>ID</DataField>
+        </Field>
+        <Field Name="SAcc">
+          <rd:TypeName>System.String</rd:TypeName>
+          <DataField>SAcc</DataField>
+        </Field>
+        <Field Name="VoucherNo">
+          <rd:TypeName>System.Int32</rd:TypeName>
+          <DataField>VoucherNo</DataField>
+        </Field>
+      </Fields>
+    </DataSet>
+  </DataSets>
+  <Width>6.25in</Width>
+  <InteractiveHeight>11in</InteractiveHeight>
+  <Language>en-US</Language>
+  <TopMargin>1in</TopMargin>
+</Report>
